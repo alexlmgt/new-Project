@@ -19,7 +19,6 @@ public class Main {
         System.out.println("list contain of " + list.get(0) +  " and " + list.get(1));
         System.out.println(immutableClass.getName() + " contain of " + immutableClass.getList().get(0) + " and " + immutableClass.getList().get(1));
 
-        System.out.println(" Buy buy");
 
 
     }
